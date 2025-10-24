@@ -1,0 +1,185 @@
+body {
+    margin: 15px;
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+/* h1 {
+    display: flex;
+    justify-content: flex-start;
+} */
+ul {
+   display: flex;
+   justify-content: space-between;
+   list-style-type: none;
+   gap: 40px;
+   
+   margin: auto;
+
+}
+ul :hover {
+    background-color: gray;
+    color: white;
+    transform: scale(1.05);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    height: 20px;
+    
+}
+.image {
+    position: relative;
+}
+.text {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 70px;
+    color: aliceblue;
+}
+h2 {
+    text-align: center;
+}
+.container2 {
+    display: flex;
+    justify-content: space-between;
+}
+h3 {
+    color: brown;
+    text-align: center;
+}
+.cont-images {
+    display: flex;
+    justify-content: space-between;
+}
+.img1{
+    position: relative;
+}
+.text1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    right: 50%;
+    bottom: 40%;
+    font-size: 20px;
+    color: white;
+}
+
+.img2{
+    position: relative;
+}
+.text2{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    right: 50%;
+    bottom: 40%;
+    font-size: 20px;
+    color: white;
+}
+
+.img3{
+    position: relative;
+}
+.text3{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    right: 50%;
+    bottom: 40%;
+    font-size: 20px;
+    color: white;
+}
+.cont-custom {
+    display: flex;
+    justify-content: space-around;
+}
+.cont-custom h1{
+    text-align: center;
+}
+h1{
+    text-align: left;
+    font-size: 60px;
+}
+.contact-section{
+    margin: 0;
+    font-family: Arial,  sans-serif;
+    background-color: #111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 60px;
+    padding: 50px;
+    gap: 50px;
+}
+.left-content {
+    width: 45%;
+}
+.left-content h1 {
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+.left-content p {
+    line-height: 1.6;
+}
+.contact-form {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact-form .row {
+    display: flex;
+    gap: 15px;
+}
+.contact-form input, .contact-form textarea {
+    padding: 12px;
+    border: none;
+    border-bottom: 1px solid #aaa;
+    background-color: transparent;
+    color: #fff;
+    flex: 1;
+}
+.contact-form textarea {
+    resize: none;
+    height: 100px;
+}
+.contact-form button {
+    padding: 12px;
+    border: none;
+    background-color: #fff;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover{
+     background-color: #ddd;
+}
+.chat-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #f7941d;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 5px 5px 0 0;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+.chat-button:hover {
+    background-color: #e2820f;
+}
+footer {
+    background-color: #fff;
+    color: #000;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+@media screen and (min-width:800px){
+    
+}
